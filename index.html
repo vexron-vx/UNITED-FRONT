@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b1118">
+<link rel="icon" href="data:,">
+<title>نبرد جهانی</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="loading"><div class="bg"></div><div class="shade"></div><div class="grain"></div><div class="lbox"><div class="ltitle">نبرد جهانی</div><div id="lmsg">در حال بارگذاری…</div><div class="lbar"><div id="lfill"></div></div><div id="ltip"></div></div></div>
+<div id="menuScr" class="screen hide"><div class="bg" style="background-image:url(img/menu.jpg)"></div><div class="shade"></div><div class="embers"></div><div class="grain"></div><div class="vign"></div>
+ <div class="mtitle"><div class="t1">نبرد جهانی</div><div class="t2">WORLD CONFLICT</div><div class="line"></div></div>
+ <div class="mmenu" id="mmenu"></div><div class="mver">v2.0</div></div>
+<div id="selScr" class="screen hide"><div class="bg" style="background-image:url(img/select.jpg)"></div><div class="shade" style="background:linear-gradient(180deg,#000d 0%,#0007 35%,#0009 70%,#000d)"></div><div class="grain"></div>
+ <div class="panel"><div class="row" style="margin:0 0 8px"><button id="selBack">→ بازگشت</button></div><h2>انتخاب کشور</h2><div class="sub">جمعیت و اقتصاد از آمار واقعی گرفته شده. کشورت را انتخاب کن و فرمانده شو.</div>
+ <input type="text" id="cs" placeholder="جستجوی کشور… (مثلاً ایران)"><div class="clist" id="cl"></div></div></div>
+<div id="cine" class="screen hide"><div class="bg"></div><div class="shade"></div><div class="embers"></div><div class="grain"></div><div class="vign"></div><div class="bars"></div><div class="flash"></div>
+ <div class="ct"><div class="k" id="cineK"></div><div class="h" id="cineH"></div></div><div class="info" id="cineI"></div></div>
+
+<div id="hud" class="hide">
+  <div id="top">
+    <div class="chip" id="cName"></div>
+    <div class="chip" title="پول">💰 <b id="hMoney">0</b><small id="hInc"></small></div>
+    <div class="chip" title="جمعیت">👥 <b id="hPop">0</b></div>
+    <div class="chip" title="رضایت">😊 <b id="hSat">0</b></div>
+    <div class="chip" title="ناآرامی" id="hUnrestChip">🔥 <b id="hUnrest">0</b></div>
+    <div class="chip" id="hDate"></div>
+  </div>
+  <div id="news"></div>
+  <div id="bottom">
+    <button id="bNext" class="big">⏭️ ماه بعد</button>
+    <button id="bAuto">▶️ خودکار</button>
+    <button id="bHome">🏠 کشور من</button>
+    <button id="bGov">🏛️ دولت</button>
+    <button id="bMode">🗺️ سیاسی</button>
+    <button id="bMenu">⚙️</button>
+  </div>
+  <div id="fps"></div>
+</div>
+
+<div id="pview" class="hide">
+  <div id="ptop"><button id="pBack">🗺️ نقشه</button><div id="pTitle"></div></div>
+  <div id="pHint">روی یکی از زمین‌های خالی بزن تا ساختمان بسازی</div>
+</div>
+
+<div id="sheet" class="hide"><button id="sheetX" style="position:absolute;left:8px;top:6px;padding:4px 10px">✕</button><div class="grab"></div><div id="sheetBody"></div></div>
+<div id="modal" class="hide"><div id="modalBox"></div></div>
+<div id="toast"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
